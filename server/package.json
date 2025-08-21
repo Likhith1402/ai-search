@@ -1,0 +1,19 @@
+{
+"name": "ai-search-server",
+"private": true,
+"version": "0.1.0",
+"type": "module",
+"scripts": {
+"dev": "tsx src/server.ts",
+"start": "node --env-file=.env dist/server.js",
+"build": "tsc -p tsconfig.json"
+},
+"dependencies": {
+"cors": "^2.8.5",
+"express": "^4.19.2"
+},
+"devDependencies": {
+"tsx": "^4.16.2",
+"typescript": "^5.5.4"
+}
+}
